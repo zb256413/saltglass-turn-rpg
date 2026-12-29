@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>盐镜行旅 · 舞台练习册</title><link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f7efd9;background:#102333;font:16px/1.55 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;min-height:100dvh;display:flex;flex-direction:column}
+header,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:15px max(4vw,16px)}
+h1{font-size:20px;margin:0 auto 0 0}small{color:#9cc5c9}img{width:41px}select,button{border:1px solid #5f7984;background:#1e3b4d;padding:8px 11px;border-radius:8px;color:inherit;font:inherit;cursor:pointer}
+option{background:#112b3a}button:focus-visible,select:focus-visible{outline:3px solid #ffc871}button[aria-pressed=true]{background:#ffd38c;color:#1d2d3a}
+main{position:relative;flex:1 1 450px;min-height:350px}
+canvas{position:absolute;width:100%;height:100%;display:block}
+#caption{flex:1;min-width:240px;font-size:14px}
+label{font-size:14px;color:#a7c7cf}#fail{color:#ffd48c}
+@media(max-width:640px){header,footer{padding:10px 14px;gap:7px}h1{font-size:18px}header small{display:none}button,select{font-size:14px}}
+</style>
+</head>
+<body>
+<header><img src="mark.svg" alt=""><h1>盐镜行旅　<small>起始工程 · 舞台练习册</small></h1><select id="site" aria-label="场景"></select><select id="person" aria-label="模型"></select></header>
+<main><canvas aria-label="三排盐台与两岸的模型"></canvas></main>
+<footer><div id="caption" role="status"><span id="fail">请先用 node serve.mjs 启动本地预览，用支持 WebGL 2 的浏览器访问终端打印的地址。</span></div>
+<button id="row">切换湿排</button><button id="act">动作预览</button><button id="still">静止</button></footer>
+<script type="module" src="sketch.mjs"></script>
+</body></html>

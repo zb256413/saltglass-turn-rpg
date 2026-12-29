@@ -1,0 +1,171 @@
+[
+  {
+    "profile": [
+      100,
+      29,
+      32,
+      6,
+      10,
+      11
+    ],
+    "wins": 12,
+    "trials": 432,
+    "by": {
+      "sail-dew": {
+        "lost-house": 93,
+        "won-house": 7,
+        "lost-mill": 8
+      },
+      "sail-fuse": {
+        "lost-house": 98,
+        "lost-mill": 8,
+        "won-house": 2
+      },
+      "prism-dew": {
+        "lost-house": 107,
+        "lost-reef": 1
+      },
+      "prism-fuse": {
+        "lost-house": 104,
+        "lost-reef": 1,
+        "won-house": 3
+      }
+    }
+  },
+  {
+    "profile": [
+      90,
+      21,
+      26,
+      4,
+      8,
+      9
+    ],
+    "wins": 107,
+    "trials": 432,
+    "by": {
+      "sail-dew": {
+        "lost-house": 63,
+        "won-house": 40,
+        "lost-mill": 5
+      },
+      "sail-fuse": {
+        "lost-house": 86,
+        "won-house": 17,
+        "lost-mill": 5
+      },
+      "prism-dew": {
+        "lost-house": 78,
+        "won-house": 29,
+        "lost-reef": 1
+      },
+      "prism-fuse": {
+        "lost-house": 86,
+        "won-house": 21,
+        "lost-reef": 1
+      }
+    }
+  },
+  {
+    "profile": [
+      84,
+      22,
+      26,
+      5,
+      8,
+      10
+    ],
+    "wins": 83,
+    "trials": 432,
+    "by": {
+      "sail-dew": {
+        "lost-house": 75,
+        "won-house": 28,
+        "lost-mill": 5
+      },
+      "sail-fuse": {
+        "lost-house": 86,
+        "won-house": 17,
+        "lost-mill": 5
+      },
+      "prism-dew": {
+        "lost-house": 86,
+        "won-house": 21,
+        "lost-reef": 1
+      },
+      "prism-fuse": {
+        "lost-house": 90,
+        "won-house": 17,
+        "lost-reef": 1
+      }
+    }
+  },
+  {
+    "profile": [
+      100,
+      21,
+      24,
+      4,
+      8,
+      10
+    ],
+    "wins": 83,
+    "trials": 432,
+    "by": {
+      "sail-dew": {
+        "lost-house": 68,
+        "won-house": 35,
+        "lost-mill": 5
+      },
+      "sail-fuse": {
+        "lost-house": 92,
+        "won-house": 11,
+        "lost-mill": 5
+      },
+      "prism-dew": {
+        "lost-house": 88,
+        "won-house": 19,
+        "lost-reef": 1
+      },
+      "prism-fuse": {
+        "lost-house": 89,
+        "won-house": 18,
+        "lost-reef": 1
+      }
+    }
+  },
+  {
+    "profile": [
+      90,
+      18,
+      23,
+      4,
+      8,
+      10
+    ],
+    "wins": 138,
+    "trials": 432,
+    "by": {
+      "sail-dew": {
+        "won-house": 48,
+        "lost-house": 55,
+        "lost-mill": 5
+      },
+      "sail-fuse": {
+        "lost-house": 75,
+        "won-house": 28,
+        "lost-mill": 5
+      },
+      "prism-dew": {
+        "lost-house": 78,
+        "won-house": 29,
+        "lost-reef": 1
+      },
+      "prism-fuse": {
+        "lost-house": 74,
+        "won-house": 33,
+        "lost-reef": 1
+      }
+    }
+  }
+]

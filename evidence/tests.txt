@@ -1,0 +1,115 @@
+$ node --version
+v24.19.0
+$ node bundle.mjs --verify
+STANDALONE match 11 modules 854945 bytes
+$ node tests/fork.mjs
+COMMON 46 5 3 46 5/6/2 fight
+hinge-a 47 hare/seal/ray R sparks foe crew outcome 5 0 34 5/6/2 fight
+hinge-a 50 night R sparks foe crew outcome 6 2 21 5/6/2 fight
+hinge-a 52 fox/break/ray R sparks foe crew outcome 6 0 0 5/6/2 won
+hinge-b 47 hare/arc/ray R sparks foe crew outcome 5 1 25 5/6/2 fight
+hinge-b 50 night R sparks foe crew outcome 5 3 12 0/0/0 lost
+COMMON 57 8 3 10 0/4/0 fight
+storm-a 58 hare/arc/ray R sparks foe crew outcome 8 1 0 0/4/0 won
+storm-b 58 hare/cut/ray R sparks foe crew outcome 8 4 1 0/4/0 fight
+storm-b 59 night R sparks foe crew outcome 8 4 1 0/0/0 lost
+FORK PASS 2 shared starts / 4 endings / 13 decisions
+$ node tests/accept.mjs
+PASS R1.1 independent starter, shared edition and exact runtime
+PASS R2.1 starting formation, initiative, input boundaries
+PASS R2.2 swap follows the wearer, zero second turns
+PASS R2.3 last-moment swap and cap
+PASS R3.1 natural tide cycle, forecast, duration and reapplication
+PASS R3.2 one-turn suppression then same-turn rewet
+PASS R3.3 two-sided water, only contacted rows dry
+PASS R4.1 direct hit, off lane, dry lightning
+PASS R4.2 armour break bonus, no overflow or negative HP
+PASS R4.3 heal dry, wet, capped, no revival with herbs
+PASS R4.4 single revival, not an extra move
+PASS R4.5 seal is tied to a wet target and expires
+PASS R5.1 telegraph, consumed shield and empty lane
+PASS R5.2 phase at exactly 45, only once and cannot bypass seal
+PASS R5.3 enemy execution order and armour on living recipients only
+PASS R6.1 end of eighth round, victory priority and distinct defeat triggers
+PASS R6.2 branching and supply floor, no duplicate relics
+PASS R6.3 second fork and recovery
+PASS R7.1 corrupt input and fabricated states
+PASS R7.2 same act checkpoint and repeated camp choices
+PASS R8.1 the tide decision at 46 HP
+PASS R8.2 last chance with one point of health left on the boss
+ROUTE sail-dew 45 won R5 7/2/0
+PASS R7/R8 sail-dew replay incl. all prefixes
+ROUTE sail-fuse 53 won R8 8/0/0
+PASS R7/R8 sail-fuse replay incl. all prefixes
+ROUTE prism-dew 50 won R6 11/5/7
+PASS R7/R8 prism-dew replay incl. all prefixes
+ROUTE prism-fuse 53 won R6 15/22/3
+PASS R7/R8 prism-fuse replay incl. all prefixes
+ROUTE hinge-b 50 lost R5 0/0/0
+PASS R7/R8 hinge-b replay incl. all prefixes
+ROUTE hinge-a 52 won R6 5/6/2
+PASS R7/R8 hinge-a replay incl. all prefixes
+ROUTE storm-b 59 lost R8 0/0/0
+PASS R7/R8 storm-b replay incl. all prefixes
+ROUTE storm-a 58 won R8 0/4/0
+PASS R7/R8 storm-a replay incl. all prefixes
+REPLAY PASS 420 prefixes 420 commands
+CHECKS PASS 30
+$ node tests/opening.mjs
+OPENING PASS 8237 prefixes 6942 complete turns 661 distinct next boards
+OPENING DETAIL 6408 turns with swap 468 with seal 120 chain edges
+$ node tests/faults.mjs
+BASELINE PASS
+CAUGHT opening-spark R2.1
+CAUGHT premature-night R2.1
+CAUGHT duplicate-action R2.2
+CAUGHT extra-swap R2.2
+CAUGHT forget-shield-reset R2.2
+CAUGHT pool-one-turn R3.1
+CAUGHT rewet-impossible R3.2
+CAUGHT chain-leaves-water R3.3
+CAUGHT no-same-row R4.1
+CAUGHT ignore-armour R2.2
+CAUGHT drop-break-bonus R4.2
+CAUGHT no-wet-heal R4.3
+CAUGHT revived-extra-turn R4.4
+CAUGHT no-seal R4.5
+CAUGHT water-bonus-off R2.2
+CAUGHT strict-below R5.2
+CAUGHT late-surge R5.2
+CAUGHT armour-dead R5.3
+CAUGHT loss-on-seven R6.1
+CAUGHT missing-supply-floor R6.2
+CAUGHT no-spark-relic R6.3
+CAUGHT wrong-retry R7.2
+CAUGHT bad-length R7.1
+CAUGHT no-archive-version R7.1
+MUTATIONS PASS 24 detected out of 24
+$ node tests/balance.mjs
+BALANCE 100/29/32/6/10/11 12 of 432
+BALANCE 90/21/26/4/8/9 107 of 432
+BALANCE 84/22/26/5/8/10 83 of 432
+BALANCE 100/21/24/4/8/10 83 of 432
+BALANCE 90/18/23/4/8/10 138 of 432
+SWEEP PASS 2160
+$ node tests/serve.mjs --visual
+LOCAL SERVER PASS starter 11 files + HEAD
+GUI custom-chromium 3.12.10 playwright 1.52.0
+STARTER 4 sites / 7 types / tide / action PASS
+GUI PASS starter no page or console errors, no external requests
+LOCAL SERVER PASS final 15 files + HEAD
+GUI custom-chromium 3.12.10 playwright 1.52.0
+STORAGE malformed / reset / unavailable PASS
+CASE OK testpc 2
+TIDE OK pc 5
+CASE OK testtouch 2
+TIDE OK touch 5
+UI KEYBOARD incl choices 52 WIN / CAMP-AND-END RELOAD PASS
+UI KEYBOARD incl choices 50 LOSS / RELOAD / REPLAY FROM 29 WIN PASS
+UI POINTER 390×844 53 WIN AT ROUND 8 PASS
+BROWSER 159.0.8154.112
+CASE OK offline 0
+STANDALONE isolated HTML offline / motion / both forks / reload PASS
+GUI PASS final no page or console errors, no external requests
+$ node tests/guide.mjs
+GUIDE PASS 109 rows
